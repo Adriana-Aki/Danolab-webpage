@@ -72,6 +72,14 @@ main {
     transform: translateY(-2px);
 }
 
+.menu-item[href="#contact"] {
+    color: #568E70;
+}
+
+.menu-item[href="#contact"]:hover {
+    color: #568E70;
+}
+
 .menu-item:active {
     transform: translateY(0);
 }
@@ -376,7 +384,8 @@ html {
     position: relative;
     width: 450px;
     height: 500px;
-    overflow: hidden;
+    overflow: visible;
+    background: transparent;
 }
 
 /* Code Blocks */
@@ -391,6 +400,7 @@ html {
     font-family: 'Courier New', monospace;
     font-size: 11px;
     min-width: 160px;
+    z-index: 2;
 }
 
 .code-header {
@@ -443,8 +453,8 @@ html {
 }
 
 .block-2 {
-    top: 200px;
-    right: 30px;
+    bottom: 60px;
+    left: 60px;
     animation-name: floatCode2;
     animation-delay: 2s;
 }
@@ -456,46 +466,53 @@ html {
     animation-duration: 6s;
     animation-iteration-count: infinite;
     animation-timing-function: ease-in-out;
+    z-index: 3;
 }
 
 .icon-content {
     width: 60px;
     height: 60px;
-    border-radius: 12px;
+    border-radius: 15px;
     display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
-    margin-bottom: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    color: white;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.app-symbol {
     font-size: 24px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    margin-bottom: 2px;
+}
+
+.platform {
+    font-size: 10px;
+    font-weight: 600;
 }
 
 .ios-icon {
     top: 80px;
-    right: 80px;
+    right: 100px;
     animation-name: bounceApp1;
     animation-delay: 1s;
 }
 
 .ios-icon .icon-content {
-    background: linear-gradient(135deg, #175885, #2d7ba6);
+    background: linear-gradient(135deg, #4a5d75 0%, #5a4b6b 100%);
 }
 
 .android-icon {
-    bottom: 120px;
-    left: 60px;
+    top: 150px;
+    right: 50px;
     animation-name: bounceApp2;
     animation-delay: 3s;
 }
 
 .android-icon .icon-content {
-    background: linear-gradient(135deg, #568E70, #6ba085);
-}
-
-.platform {
-    font-size: 12px;
-    color: #666;
-    font-weight: 600;
+    background: linear-gradient(135deg, #4a7c59 0%, #3d6b47 100%);
 }
 
 /* Terminal */
@@ -511,6 +528,7 @@ html {
     animation-iteration-count: infinite;
     animation-delay: 4s;
     box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+    z-index: 4;
 }
 
 .terminal-header {
@@ -542,17 +560,18 @@ html {
 /* Browser Window */
 .browser-window {
     position: absolute;
-    top: 120px;
+    top: 80px;
     left: 80px;
     background: #ffffff;
     border-radius: 8px;
-    width: 120px;
+    width: 150px;
     height: 80px;
     box-shadow: 0 4px 15px rgba(0,0,0,0.1);
     animation-name: browserFloat;
     animation-duration: 7s;
     animation-iteration-count: infinite;
     animation-delay: 1.5s;
+    z-index: 5;
 }
 
 .browser-header {
@@ -615,12 +634,13 @@ html {
     animation-iteration-count: infinite;
     animation-timing-function: ease-in-out;
     box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    z-index: 6;
 }
 
 .icon-1 { top: 60px; left: 200px; animation-name: floatIcon1; animation-delay: 0.5s; }
-.icon-2 { top: 160px; left: 320px; animation-name: floatIcon2; animation-delay: 1.5s; }
-.icon-3 { top: 280px; left: 40px; animation-name: floatIcon3; animation-delay: 2.5s; }
-.icon-4 { bottom: 200px; right: 120px; animation-name: floatIcon4; animation-delay: 3.5s; }
+.icon-2 { bottom: 120px; left: 160px; animation-name: floatIcon2; animation-delay: 1.5s; }
+.icon-3 { top: 180px; left: 40px; animation-name: floatIcon3; animation-delay: 2.5s; }
+.icon-4 { bottom: 160px; right: 60px; animation-name: floatIcon4; animation-delay: 3.5s; }
 .icon-5 { bottom: 80px; left: 200px; animation-name: floatIcon5; animation-delay: 4.5s; }
 .icon-6 { top: 40px; right: 160px; animation-name: floatIcon6; animation-delay: 0s; }
 
@@ -692,6 +712,51 @@ html {
 @keyframes blink {
     0%, 50% { opacity: 1; }
     51%, 100% { opacity: 0; }
+}
+
+/* Danolab Logo Animation */
+.logo-animation {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    animation-name: logoPulsate;
+    animation-duration: 6s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+    animation-delay: 0.5s;
+    z-index: 0;
+}
+
+.animated-logo {
+    width: 300px;
+    height: auto;
+    opacity: 0.3;
+    filter: drop-shadow(0 8px 30px rgba(23, 88, 133, 0.2));
+    transition: all 0.3s ease;
+}
+
+.animated-logo:hover {
+    opacity: 0.5;
+}
+
+@keyframes logoPulsate {
+    0%, 100% {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 0.3;
+    }
+    25% {
+        transform: translate(-50%, -50%) scale(1.2);
+        opacity: 0.4;
+    }
+    50% {
+        transform: translate(-50%, -50%) scale(0.8);
+        opacity: 0.25;
+    }
+    75% {
+        transform: translate(-50%, -50%) scale(1.1);
+        opacity: 0.35;
+    }
 }
 
 /* Contact Section */
