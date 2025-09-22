@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danolab</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="menu">
+        <div class="menu-logo">
+            <a href="#home">
+                <img src="images/SVG (vektorove web)/danolab-logo-main-main.svg" alt="Danolab Logo" class="logo">
+            </a>
+        </div>
+        <div class="menu-items">
+            <a href="#home" class="menu-item" data-sk="Domov" data-en="Home">Domov</a>
+            <a href="#about" class="menu-item" data-sk="O nás" data-en="About">O nás</a>
+            <a href="our-work.html" class="menu-item" data-sk="Naša práca" data-en="Our Work">Naša práca</a>
+            <a href="#contact" class="menu-item" data-sk="Kontakt" data-en="Contact">Kontakt</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="section">
+            <video class="home-video" autoplay muted loop playsinline preload="auto">
+                <source src="images/home-video.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <div class="video-overlay"></div>
+            <div class="container">
+                <h1 data-sk="Vitajte v Danolab" data-en="Welcome to Danolab">Vitajte v Danolab</h1>
+                <p data-sk="Inovatívne riešenia pre budúcnosť" data-en="Innovative solutions for the future">Inovatívne riešenia pre budúcnosť</p>
+                <div class="cta-buttons">
+                    <a href="#about" class="btn-secondary" data-sk="O nás" data-en="About Us">O nás</a>
+                    <a href="#contact" class="btn-primary" data-sk="Kontaktujte nás" data-en="Get in Touch">Kontaktujte nás</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2 data-sk="O nás" data-en="About Us">O nás</h2>
+                <p data-sk="Sme tím odborníkov zameraných na inovatívne technológie a riešenia." data-en="We are a team of experts focused on innovative technologies and solutions.">Sme tím odborníkov zameraných na inovatívne technológie a riešenia.</p>
+                <p data-sk="Naša misia je poskytovať kvalitné služby a produkty našim klientom." data-en="Our mission is to provide quality services and products to our clients.">Naša misia je poskytovať kvalitné služby a produkty našim klientom.</p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 data-sk="Kontakt" data-en="Contact">Kontakt</h2>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h3 data-sk="Email" data-en="Email">Email</h3>
+                        <p>info@danolab.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3 data-sk="Telefón" data-en="Phone">Telefón</h3>
+                        <p>+421 xxx xxx xxx</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3 data-sk="Adresa" data-en="Address">Adresa</h3>
+                        <p data-sk="Bratislava, Slovensko" data-en="Bratislava, Slovakia">Bratislava, Slovensko</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Danolab</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
