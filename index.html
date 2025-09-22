@@ -3,23 +3,186 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Web Page</title>
+    <title>Danolab</title>
     <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <header>
-        <h1>Welcome to My Web Page</h1>
-    </header>
+    <nav class="menu">
+        <div class="menu-logo">
+            <a href="#home">
+                <img src="images/SVG (vektorove web)/danolab-logo-main-main.svg" alt="Danolab Logo" class="logo">
+            </a>
+        </div>
+        <div class="menu-items">
+            <a href="#home" class="menu-item" data-sk="Domov" data-en="Home">Domov</a>
+            <a href="#about" class="menu-item" data-sk="O nás" data-en="About">O nás</a>
+            <a href="our-work.html" class="menu-item" data-sk="Naša práca" data-en="Our Work">Naša práca</a>
+            <a href="#contact" class="menu-item" data-sk="Kontakt" data-en="Contact">Kontakt</a>
+        </div>
+    </nav>
 
     <main>
-        <section>
-            <h2>About</h2>
-            <p>This is a basic web page with HTML, CSS, and JavaScript.</p>
+        <!-- Home Section -->
+        <section id="home" class="section">
+            <video class="home-video" autoplay muted loop playsinline preload="auto">
+                <source src="images/home-video.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <div class="video-overlay"></div>
+            <div class="container">
+                <h1 data-sk="Vitajte v Danolab" data-en="Welcome to Danolab">Vitajte v Danolab</h1>
+                <p data-sk="Inovatívne riešenia pre budúcnosť" data-en="Innovative solutions for the future">Inovatívne riešenia pre budúcnosť</p>
+                <div class="cta-buttons">
+                    <a href="#about" class="btn-secondary" data-sk="O nás" data-en="About Us">O nás</a>
+                    <a href="#contact" class="btn-primary" data-sk="Kontaktujte nás" data-en="Get in Touch">Kontaktujte nás</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2 data-sk="O nás" data-en="About Us">O nás</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3 data-sk="Rodinný softwarový dom" data-en="Family Softhouse">Rodinný softwarový dom</h3>
+                        <p data-sk="Sme rodinný softhouse s bohatým portfóliom vývoja mobilných aplikácií pre iOS a Android platformy. Naša expertíza sa rozširuje na celý digitálny ekosystém." data-en="We are a family softhouse with a rich portfolio of mobile app development for iOS and Android platforms. Our expertise extends across the entire digital ecosystem.">Sme rodinný softhouse s bohatým portfóliom vývoja mobilných aplikácií pre iOS a Android platformy. Naša expertíza sa rozširuje na celý digitálny ekosystém.</p>
+
+                        <h4 data-sk="Naše služby" data-en="Our Services">Naše služby</h4>
+                        <ul class="services-list">
+                            <li data-sk="📱 Vývoj mobilných aplikácií (iOS & Android)" data-en="📱 Mobile App Development (iOS & Android)">📱 Vývoj mobilných aplikácií (iOS & Android)</li>
+                            <li data-sk="🌐 Webový vývoj a dizajn" data-en="🌐 Web Development & Design">🌐 Webový vývoj a dizajn</li>
+                            <li data-sk="📊 Product Management" data-en="📊 Product Management">📊 Product Management</li>
+                            <li data-sk="🎨 UI/UX Dizajn" data-en="🎨 UI/UX Design">🎨 UI/UX Dizajn</li>
+                        </ul>
+
+                        <p data-sk="Kombinujeme technické znalosti s kreatívnym prístupom, aby sme vytvorili digitálne riešenia, ktoré skutočne fungují a prinášajú hodnotu našim klientom." data-en="We combine technical expertise with a creative approach to build digital solutions that truly work and bring value to our clients.">Kombinujeme technické znalosti s kreatívnym prístupom, aby sme vytvorili digitálne riešenia, ktoré skutočne fungují a prinášajú hodnotu našim klientom.</p>
+                    </div>
+                    <div class="about-animation">
+                        <div class="dev-animation">
+                            <!-- Code Blocks -->
+                            <div class="code-block block-1">
+                                <div class="code-header">
+                                    <div class="dots">
+                                        <span class="dot red"></span>
+                                        <span class="dot yellow"></span>
+                                        <span class="dot green"></span>
+                                    </div>
+                                    <span class="filename">app.js</span>
+                                </div>
+                                <div class="code-content">
+                                    <div class="line"><span class="keyword">function</span> <span class="function">createApp</span>() {</div>
+                                    <div class="line">  <span class="keyword">return</span> <span class="string">"Hello"</span>;</div>
+                                    <div class="line">}</div>
+                                </div>
+                            </div>
+
+                            <div class="code-block block-2">
+                                <div class="code-header">
+                                    <div class="dots">
+                                        <span class="dot red"></span>
+                                        <span class="dot yellow"></span>
+                                        <span class="dot green"></span>
+                                    </div>
+                                    <span class="filename">style.css</span>
+                                </div>
+                                <div class="code-content">
+                                    <div class="line"><span class="selector">.app</span> {</div>
+                                    <div class="line">  <span class="property">color</span>: <span class="value">#175885</span>;</div>
+                                    <div class="line">}</div>
+                                </div>
+                            </div>
+
+                            <!-- Mobile App Icons -->
+                            <div class="app-icon ios-icon">
+                                <div class="icon-content">
+                                    <div class="app-symbol">📱</div>
+                                </div>
+                                <span class="platform">iOS</span>
+                            </div>
+
+                            <div class="app-icon android-icon">
+                                <div class="icon-content">
+                                    <div class="app-symbol">🤖</div>
+                                </div>
+                                <span class="platform">Android</span>
+                            </div>
+
+                            <!-- Terminal Window -->
+                            <div class="terminal">
+                                <div class="terminal-header">
+                                    <div class="dots">
+                                        <span class="dot red"></span>
+                                        <span class="dot yellow"></span>
+                                        <span class="dot green"></span>
+                                    </div>
+                                    <span class="terminal-title">Terminal</span>
+                                </div>
+                                <div class="terminal-content">
+                                    <div class="terminal-line">$ npm install</div>
+                                    <div class="terminal-line">$ npm run build</div>
+                                    <div class="terminal-line cursor">$ _</div>
+                                </div>
+                            </div>
+
+                            <!-- Floating Dev Icons -->
+                            <div class="floating-icons">
+                                <div class="dev-icon icon-1">{ }</div>
+                                <div class="dev-icon icon-2">&lt;/&gt;</div>
+                                <div class="dev-icon icon-3">📦</div>
+                                <div class="dev-icon icon-4">🔧</div>
+                                <div class="dev-icon icon-5">⚛️</div>
+                                <div class="dev-icon icon-6">🌐</div>
+                            </div>
+
+                            <!-- Browser Window -->
+                            <div class="browser-window">
+                                <div class="browser-header">
+                                    <div class="dots">
+                                        <span class="dot red"></span>
+                                        <span class="dot yellow"></span>
+                                        <span class="dot green"></span>
+                                    </div>
+                                    <div class="url-bar">danolab.com</div>
+                                </div>
+                                <div class="browser-content">
+                                    <div class="web-element"></div>
+                                    <div class="web-element small"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 data-sk="Kontakt" data-en="Contact">Kontakt</h2>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h3 data-sk="Email" data-en="Email">Email</h3>
+                        <p>info@danolab.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3 data-sk="Telefón" data-en="Phone">Telefón</h3>
+                        <p>+421 xxx xxx xxx</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3 data-sk="Adresa" data-en="Address">Adresa</h3>
+                        <p data-sk="Bratislava, Slovensko" data-en="Bratislava, Slovakia">Bratislava, Slovensko</p>
+                    </div>
+                </div>
+            </div>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2024 My Web Page</p>
+        <p>&copy; 2024 Danolab</p>
     </footer>
 
     <script src="script.js"></script>
