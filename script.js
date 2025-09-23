@@ -77,10 +77,84 @@ document.addEventListener('DOMContentLoaded', function() {
         }
     }
 
+    // Burger menu functionality
+    function initBurgerMenu() {
+        const burgerMenu = document.querySelector('.burger-menu');
+        const menuItems = document.querySelector('.menu-items');
+
+        if (burgerMenu && menuItems) {
+            burgerMenu.addEventListener('click', function() {
+                burgerMenu.classList.toggle('active');
+                menuItems.classList.toggle('active');
+            });
+
+            // Close menu when clicking on menu items
+            const menuItemLinks = document.querySelectorAll('.menu-item');
+            menuItemLinks.forEach(item => {
+                item.addEventListener('click', function() {
+                    burgerMenu.classList.remove('active');
+                    menuItems.classList.remove('active');
+                });
+            });
+
+            // Close menu when clicking outside
+            document.addEventListener('click', function(e) {
+                if (!burgerMenu.contains(e.target) && !menuItems.contains(e.target)) {
+                    burgerMenu.classList.remove('active');
+                    menuItems.classList.remove('active');
+                }
+            });
+        }
+    }
+
+    // Scroll to member section
+    window.scrollToMember = function(memberId) {
+        const memberSection = document.getElementById(memberId);
+        if (memberSection) {
+            memberSection.scrollIntoView({
+                behavior: 'smooth',
+                block: 'start'
+            });
+        }
+    };
+
+    // Scroll animations
+    function initScrollAnimations() {
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    if (entry.target.classList.contains('member-section')) {
+                        entry.target.classList.add('visible');
+                    }
+                    if (entry.target.classList.contains('project-card')) {
+                        entry.target.classList.add('animate-on-scroll');
+                    }
+                }
+            });
+        }, observerOptions);
+
+        // Observe member sections
+        document.querySelectorAll('.member-section').forEach(section => {
+            observer.observe(section);
+        });
+
+        // Observe project cards
+        document.querySelectorAll('.project-card').forEach(card => {
+            observer.observe(card);
+        });
+    }
+
     // Initialize functions
     detectLanguageAndTranslate();
     initSmoothScrolling();
     initVideoDebugging();
+    initBurgerMenu();
+    initScrollAnimations();
 
     const header = document.querySelector('h1');
     if (header) {
