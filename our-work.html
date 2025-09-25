@@ -1,9 +1,75 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sk">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Danolab - Our Work</title>
+
+    <!-- SEO Meta Tags -->
+    <title>Danolab - Náš Tím Expertov | Mobilný Vývoj & UX Design</title>
+    <meta name="description" content="Spoznajte náš tím expertov v Danolab. Daniel Janočko - Android/iOS Developer & Tech Lead, Adriana Janočková - Product Manager & UX Enthusiast. Mobilné aplikácie a používateľský dizajn.">
+    <meta name="keywords" content="mobilný vývoj, android developer, ios developer, ux design, product manager, tech lead, mobile apps, slovakia, bratislava, flutter, react native">
+    <meta name="author" content="Danolab">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="Slovak">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Danolab - Náš Tím Expertov | Mobilný Vývoj & UX Design">
+    <meta property="og:description" content="Spoznajte náš tím expertov v Danolab. Špecializujeme sa na mobilný vývoj, Android, iOS a používateľský dizajn.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://danolab.sk/our-work.html">
+    <meta property="og:image" content="https://danolab.sk/images/danolab-team-preview.jpg">
+    <meta property="og:site_name" content="Danolab">
+    <meta property="og:locale" content="sk_SK">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Danolab - Náš Tím Expertov">
+    <meta name="twitter:description" content="Mobilný vývoj, Android, iOS a UX design od profesionálov">
+    <meta name="twitter:image" content="https://danolab.sk/images/danolab-team-preview.jpg">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://danolab.sk/our-work.html">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+    <!-- Schema.org structured data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Danolab",
+        "url": "https://danolab.sk",
+        "logo": "https://danolab.sk/images/SVG (vektorove web)/danolab-logo-main-main.svg",
+        "description": "Profesionálny tím pre mobilný vývoj a UX design",
+        "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "SK"
+        },
+        "employee": [
+            {
+                "@type": "Person",
+                "name": "Daniel Janočko",
+                "jobTitle": "Android/iOS Developer & Tech Lead",
+                "worksFor": {
+                    "@type": "Organization",
+                    "name": "Danolab"
+                }
+            },
+            {
+                "@type": "Person",
+                "name": "Adriana Janočková",
+                "jobTitle": "Product Manager & UX Enthusiast",
+                "worksFor": {
+                    "@type": "Organization",
+                    "name": "Danolab"
+                }
+            }
+        ]
+    }
+    </script>
+
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -30,37 +96,60 @@
     </nav>
 
     <main>
-        <!-- Our Work Header -->
-        <section class="section work-header">
-            <div class="container">
-                <h1 data-sk="Naša práca" data-en="Our Work">Naša práca</h1>
-                <p data-sk="Spoznajte náš tím a ich individuálne projekty" data-en="Meet our team and their individual projects">Spoznajte náš tím a ich individuálne projekty</p>
+        <!-- Our Team Header -->
+        <section class="section team-header">
+            <div class="animated-bubbles">
+                <div class="bubble bubble-1"></div>
+                <div class="bubble bubble-2"></div>
+                <div class="bubble bubble-3"></div>
+                <div class="bubble bubble-4"></div>
+                <div class="bubble bubble-5"></div>
+                <div class="bubble bubble-6"></div>
             </div>
-        </section>
-
-        <!-- Team Bubbles Section -->
-        <section class="section team-bubbles">
             <div class="container">
-                <div class="bubbles-container">
-                    <div class="team-bubble" data-target="daniel" onclick="scrollToMember('daniel')">
-                        <div class="bubble-avatar male-avatar">
-                            <div class="avatar-icon">👨‍💻</div>
-                        </div>
-                        <div class="bubble-info">
-                            <h3>Daniel Žák</h3>
-                            <p data-sk="Lead Developer" data-en="Lead Developer">Lead Developer</p>
-                            <span class="bubble-hint" data-sk="Kliknite pre projekty" data-en="Click for projects">Kliknite pre projekty</span>
+                <div class="team-header-content">
+                    <div class="header-top">
+                        <h1 data-sk="Spoznajte náš tím expertov" data-en="Meet our team of experts">Spoznajte náš tím expertov</h1>
+                        <div class="center-logo">
+                            <img src="images/SVG (vektorove web)/danolab-logo-main-main.svg" alt="Danolab Logo" class="logo-center">
                         </div>
                     </div>
 
-                    <div class="team-bubble" data-target="adriana" onclick="scrollToMember('adriana')">
-                        <div class="bubble-avatar female-avatar">
-                            <div class="avatar-icon">👩‍🎨</div>
+                    <div class="team-connections">
+                        <div class="team-member-connection daniel-connection" data-target="daniel" onclick="scrollToMember('daniel')">
+                            <div class="member-bubble daniel-bubble">
+                                <img src="images/Daniel.png" alt="Daniel Janočko" class="bubble-photo daniel-photo">
+                            </div>
+                            <div class="connection-line">
+                                <div class="member-info">
+                                    <h3>Daniel Janočko</h3>
+                                    <p>Android/iOS Developer & Tech Lead</p>
+                                </div>
+                                <div class="learn-more-btn">
+                                    <span>Learn more</span>
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                        <path d="M7 17L17 7M17 7H7M17 7V17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </div>
+                            </div>
                         </div>
-                        <div class="bubble-info">
-                            <h3>Adriana Janočková</h3>
-                            <p data-sk="Product Manager & Designer" data-en="Product Manager & Designer">Product Manager & Designer</p>
-                            <span class="bubble-hint" data-sk="Kliknite pre projekty" data-en="Click for projects">Kliknite pre projekty</span>
+
+                        <div class="team-member-connection adriana-connection" data-target="adriana" onclick="scrollToMember('adriana')">
+                            <div class="member-bubble adriana-bubble">
+                                <img src="images/Adriana.png" alt="Adriana Janočková" class="bubble-photo adriana-photo">
+                            </div>
+                            <div class="connection-line">
+                                <div class="member-info">
+                                    <h3>Adriana Janočková</h3>
+                                    <p>Product Manager & UX Enthusiast</p>
+                                </div>
+                                <div class="learn-more-btn">
+                                    <span>Learn more</span>
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                        <path d="M7 17L17 7M17 7H7M17 7V17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -72,13 +161,38 @@
             <div class="container">
                 <div class="member-header">
                     <div class="member-intro">
-                        <div class="member-avatar male-avatar-large">
-                            <div class="avatar-icon">👨‍💻</div>
+                        <div class="member-basic-info">
+                            <div class="basic-info-text">
+                                <h2>Daniel Janočko</h2>
+                                <h3 data-sk="Android/iOS Developer, Tech Lead" data-en="Android/iOS Developer, Tech Lead">Android/iOS Developer, Tech Lead</h3>
+                                <p data-sk="Vášnivý vývojár s expertízou v mobilnom vývoji. Ako tech lead vedie tímy pri vytváraní inovatívnych mobilných riešení. Špecializuje sa na Android, iOS a hybridné technológie." data-en="Passionate developer with expertise in mobile development. As tech lead, leads teams in creating innovative mobile solutions. Specializes in Android, iOS and hybrid technologies.">Vášnivý vývojár s expertízou v mobilnom vývoji. Ako tech lead vedie tímy pri vytváraní inovatívnych mobilných riešení. Špecializuje sa na Android, iOS a hybridné technológie.</p>
+                            </div>
+                            <div class="member-photo">
+                                <img src="images/Daniel.png" alt="Daniel Janočko" class="member-photo-img">
+                            </div>
                         </div>
-                        <div class="member-details">
-                            <h2>Daniel Žák</h2>
-                            <h3 data-sk="Lead Developer & CEO" data-en="Lead Developer & CEO">Lead Developer & CEO</h3>
-                            <p data-sk="Vášnivý vývojár s 8+ rokmi skúseností v mobilnom a webovom vývoji. Špecializuje sa na React Native, Node.js a cloud architektúry." data-en="Passionate developer with 8+ years of experience in mobile and web development. Specializes in React Native, Node.js and cloud architectures.">Vášnivý vývojár s 8+ rokmi skúseností v mobilnom a webovom vývoji. Špecializuje sa na React Native, Node.js a cloud architektúry.</p>
+
+                        <div class="member-values">
+                                <h4>Hodnoty & Technológie</h4>
+                                <div class="values-grid">
+                                    <div class="value-item">
+                                        <strong>Kvalita kódu:</strong> Dôraz na clean code a best practices
+                                    </div>
+                                    <div class="value-item">
+                                        <strong>Tímová práca:</strong> Mentoring a vedenie vývojových tímov
+                                    </div>
+                                    <div class="value-item">
+                                        <strong>Inovácie:</strong> Využívanie najnovších technológií
+                                    </div>
+                                </div>
+                                <div class="tech-stack">
+                                    <span class="tech-badge">Android</span>
+                                    <span class="tech-badge">iOS</span>
+                                    <span class="tech-badge">React Native</span>
+                                    <span class="tech-badge">Kotlin</span>
+                                    <span class="tech-badge">Swift</span>
+                                    <span class="tech-badge">Flutter</span>
+                                </div>
                         </div>
                     </div>
                 </div>
@@ -86,32 +200,48 @@
                 <div class="projects-grid">
                     <div class="project-card animate-on-scroll">
                         <div class="project-image">
-                            <div class="placeholder-image dev-project"></div>
+                            <div class="placeholder-image dev-project travel-app"></div>
                         </div>
                         <div class="project-content">
-                            <h4 data-sk="Mobilná E-commerce aplikácia" data-en="Mobile E-commerce App">Mobilná E-commerce aplikácia</h4>
-                            <p data-sk="Komplexná mobilná aplikácia pre online predaj s real-time notifikáciami a pokročilým inventory managementom." data-en="Comprehensive mobile app for online sales with real-time notifications and advanced inventory management.">Komplexná mobilná aplikácia pre online predaj s real-time notifikáciami a pokročilým inventory managementom.</p>
+                            <h4 data-sk="Travel Booking App" data-en="Travel Booking App">Travel Booking App</h4>
+                            <p data-sk="Vedenie vývoja mobilnej aplikácie pre cestovanie s pokročilými funkciami pre vyhľadávanie a rezerváciu ciest. Implementácia offline režimu a real-time notifikácií." data-en="Leading development of travel mobile app with advanced features for trip search and booking. Implementation of offline mode and real-time notifications.">Vedenie vývoja mobilnej aplikácie pre cestovanie s pokročilými funkciami pre vyhľadávanie a rezerváciu ciest. Implementácia offline režimu a real-time notifikácií.</p>
                             <div class="project-tech">
                                 <span class="tech-tag">React Native</span>
-                                <span class="tech-tag">Node.js</span>
-                                <span class="tech-tag">MongoDB</span>
-                                <span class="tech-tag">AWS</span>
+                                <span class="tech-tag">TypeScript</span>
+                                <span class="tech-tag">GraphQL</span>
+                                <span class="tech-tag">Redux</span>
                             </div>
                         </div>
                     </div>
 
                     <div class="project-card animate-on-scroll">
                         <div class="project-image">
-                            <div class="placeholder-image dev-project"></div>
+                            <div class="placeholder-image dev-project mobile-banking"></div>
                         </div>
                         <div class="project-content">
-                            <h4 data-sk="IoT Monitoring Dashboard" data-en="IoT Monitoring Dashboard">IoT Monitoring Dashboard</h4>
-                            <p data-sk="Real-time dashboard pre monitorovanie IoT zariadení s pokročilými analytickými nástrojmi a prediktívnymi modelmi." data-en="Real-time dashboard for IoT device monitoring with advanced analytics and predictive models.">Real-time dashboard pre monitorovanie IoT zariadení s pokročilými analytickými nástrojmi a prediktívnymi modelmi.</p>
+                            <h4 data-sk="Bezpečná Banking App" data-en="Secure Banking App">Bezpečná Banking App</h4>
+                            <p data-sk="Vývoj cross-platform bankovej aplikácie s biometrickým overovaním, end-to-end šifrovaním a pokročilými bezpečnostnými funkciami." data-en="Development of cross-platform banking app with biometric authentication, end-to-end encryption, and advanced security features.">Vývoj cross-platform bankovej aplikácie s biometrickým overovaním, end-to-end šifrovaním a pokročilými bezpečnostnými funkciami.</p>
                             <div class="project-tech">
-                                <span class="tech-tag">Vue.js</span>
-                                <span class="tech-tag">Python</span>
-                                <span class="tech-tag">InfluxDB</span>
-                                <span class="tech-tag">Docker</span>
+                                <span class="tech-tag">Flutter</span>
+                                <span class="tech-tag">Kotlin</span>
+                                <span class="tech-tag">Swift</span>
+                                <span class="tech-tag">Firebase</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card animate-on-scroll">
+                        <div class="project-image">
+                            <div class="placeholder-image dev-project productivity-app"></div>
+                        </div>
+                        <div class="project-content">
+                            <h4 data-sk="Team Productivity Suite" data-en="Team Productivity Suite">Team Productivity Suite</h4>
+                            <p data-sk="Komplexný mobilný nástroj pre riadenie tímov s real-time kolaboráciou, task managementom a analytickými dashboardmi." data-en="Comprehensive mobile tool for team management with real-time collaboration, task management, and analytics dashboards.">Komplexný mobilný nástroj pre riadenie tímov s real-time kolaboráciou, task managementom a analytickými dashboardmi.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">React Native</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">Socket.io</span>
+                                <span class="tech-tag">PostgreSQL</span>
                             </div>
                         </div>
                     </div>
@@ -119,18 +249,46 @@
             </div>
         </section>
 
+        <!-- Curved Transition -->
+        <div class="daniel-to-adriana-transition"></div>
+
         <!-- Adriana's Section -->
         <section id="adriana" class="member-section adriana-section">
             <div class="container">
                 <div class="member-header">
                     <div class="member-intro">
-                        <div class="member-avatar female-avatar-large">
-                            <div class="avatar-icon">👩‍🎨</div>
+                        <div class="member-basic-info">
+                            <div class="basic-info-text">
+                                <h2>Adriana Janočková</h2>
+                                <h3 data-sk="Product Manager, UI/UX Enthusiast & Aspiring Frontend Developer" data-en="Product Manager, UI/UX Enthusiast & Aspiring Frontend Developer">Product Manager, UI/UX Enthusiast & Aspiring Frontend Developer</h3>
+                                <p data-sk="Strategická mysliteľka s vášňou pre používateľský dizajn. Kombinujem product management s UI/UX návrhom a aktívne sa vzdelávam vo frontend developmente. Verím, že najlepšie produkty vznikajú na priesečníku stratégie, dizajnu a technológií." data-en="Strategic thinker with passion for user design. I combine product management with UI/UX design and actively learn frontend development. I believe the best products emerge at the intersection of strategy, design and technology.">Strategická mysliteľka s vášňou pre používateľský dizajn. Kombinujem product management s UI/UX návrhom a aktívne sa vzdelávam vo frontend developmente. Verím, že najlepšie produkty vznikajú na priesečníku stratégie, dizajnu a technológií.</p>
+                            </div>
+                            <div class="member-photo">
+                                <img src="images/Adriana.png" alt="Adriana Janočková" class="member-photo-img">
+                            </div>
                         </div>
-                        <div class="member-details">
-                            <h2>Adriana Janočková</h2>
-                            <h3 data-sk="Product Manager & UX Designer" data-en="Product Manager & UX Designer">Product Manager & UX Designer</h3>
-                            <p data-sk="Kreativita stretáva stratégiu. Špecializujem sa na user experience design a product management pre digitálne produkty s dôrazom na používateľské potreby." data-en="Creativity meets strategy. I specialize in user experience design and product management for digital products with focus on user needs.">Kreativita stretáva stratégiu. Špecializujem sa na user experience design a product management pre digitálne produkty s dôrazom na používateľské potreby.</p>
+
+                        <div class="member-values">
+                                <h4>Hodnoty & Technológie</h4>
+                                <div class="values-grid">
+                                    <div class="value-item">
+                                        <strong>User-centric design:</strong> Vždy na prvom mieste sú potreby používateľov
+                                    </div>
+                                    <div class="value-item">
+                                        <strong>Iteratívny prístup:</strong> Neustále testovanie a zlepšovanie
+                                    </div>
+                                    <div class="value-item">
+                                        <strong>Celoživotné učenie:</strong> Rozvoj frontend development skills
+                                    </div>
+                                </div>
+                                <div class="tech-stack">
+                                    <span class="tech-badge">Figma</span>
+                                    <span class="tech-badge">Adobe XD</span>
+                                    <span class="tech-badge">HTML/CSS</span>
+                                    <span class="tech-badge">JavaScript</span>
+                                    <span class="tech-badge">React</span>
+                                    <span class="tech-badge">Product Strategy</span>
+                                </div>
                         </div>
                     </div>
                 </div>
@@ -138,15 +296,15 @@
                 <div class="projects-grid">
                     <div class="project-card animate-on-scroll">
                         <div class="project-image">
-                            <div class="placeholder-image design-project"></div>
+                            <div class="placeholder-image design-project e-commerce-redesign"></div>
                         </div>
                         <div class="project-content">
-                            <h4 data-sk="Vzdelávacia platforma UX" data-en="Educational Platform UX">Vzdelávacia platforma UX</h4>
-                            <p data-sk="Kompletný redesign vzdelávacej platformy s dôrazom na accessibility a engagement študentov. Zvýšenie user retention o 40%." data-en="Complete redesign of educational platform focusing on accessibility and student engagement. Increased user retention by 40%.">Kompletný redesign vzdelávacej platformy s dôrazom na accessibility a engagement študentov. Zvýšenie user retention o 40%.</p>
+                            <h4 data-sk="E-commerce Platform Redesign" data-en="E-commerce Platform Redesign">E-commerce Platform Redesign</h4>
+                            <p data-sk="Komplexný product management a UX redesign e-commerce platformy. Vedenie cross-funkčného tímu, user research a implementácia design systému, ktorý zvýšil konverzie o 35%." data-en="Comprehensive product management and UX redesign of e-commerce platform. Leading cross-functional team, user research and design system implementation that increased conversions by 35%.">Komplexný product management a UX redesign e-commerce platformy. Vedenie cross-funkčného tímu, user research a implementácia design systému, ktorý zvýšil konverzie o 35%.</p>
                             <div class="project-tech">
+                                <span class="tech-tag">Product Strategy</span>
                                 <span class="tech-tag">Figma</span>
                                 <span class="tech-tag">User Research</span>
-                                <span class="tech-tag">Prototyping</span>
                                 <span class="tech-tag">A/B Testing</span>
                             </div>
                         </div>
@@ -154,16 +312,32 @@
 
                     <div class="project-card animate-on-scroll">
                         <div class="project-image">
-                            <div class="placeholder-image design-project"></div>
+                            <div class="placeholder-image design-project mobile-first"></div>
                         </div>
                         <div class="project-content">
-                            <h4 data-sk="Fintech App Design System" data-en="Fintech App Design System">Fintech App Design System</h4>
-                            <p data-sk="Vytvorenie komplexného design systému pre fintech aplikáciu s modulárnymi komponentami a konzistentným branding-om." data-en="Creation of comprehensive design system for fintech application with modular components and consistent branding.">Vytvorenie komplexného design systému pre fintech aplikáciu s modulárnymi komponentami a konzistentným branding-om.</p>
+                            <h4 data-sk="Mobile-First SaaS Dashboard" data-en="Mobile-First SaaS Dashboard">Mobile-First SaaS Dashboard</h4>
+                            <p data-sk="Product management a UX design pre SaaS platformu s mobile-first prístupom. Definovanie product roadmap, koordinácia s vývojovým tímom a implementácia responsive dizajnu." data-en="Product management and UX design for SaaS platform with mobile-first approach. Defining product roadmap, coordinating with development team and implementing responsive design.">Product management a UX design pre SaaS platformu s mobile-first prístupom. Definovanie product roadmap, koordinácia s vývojovým tímom a implementácia responsive dizajnu.</p>
                             <div class="project-tech">
-                                <span class="tech-tag">Design System</span>
-                                <span class="tech-tag">Sketch</span>
-                                <span class="tech-tag">InVision</span>
-                                <span class="tech-tag">Brand Design</span>
+                                <span class="tech-tag">Adobe XD</span>
+                                <span class="tech-tag">Product Roadmap</span>
+                                <span class="tech-tag">Responsive Design</span>
+                                <span class="tech-tag">Agile</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card animate-on-scroll">
+                        <div class="project-image">
+                            <div class="placeholder-image design-project frontend-project"></div>
+                        </div>
+                        <div class="project-content">
+                            <h4 data-sk="Personal Portfolio Development" data-en="Personal Portfolio Development">Personal Portfolio Development</h4>
+                            <p data-sk="Vlastný frontend projekt postavený v React-e ako súčasť môjho vzdelávania vo frontend developmente. Aplikácia moderných UX princípov s dôrazom na performance a accessibility." data-en="Personal frontend project built in React as part of my frontend development education. Application of modern UX principles with focus on performance and accessibility.">Vlastný frontend projekt postavený v React-e ako súčasť môjho vzdelávania vo frontend developmente. Aplikácia moderných UX princípov s dôrazom na performance a accessibility.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">TypeScript</span>
+                                <span class="tech-tag">CSS-in-JS</span>
+                                <span class="tech-tag">Accessibility</span>
                             </div>
                         </div>
                     </div>
